@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/etInput"
+        android:hint="Nhập dãy số nguyên (cách nhau bởi dấu phẩy)"
+        android:inputType="text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <RadioGroup
+        android:id="@+id/rgAlgo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/rbSelection"
+            android:text="SelectionSort"/>
+        <RadioButton android:id="@+id/rbInsertion"
+            android:text="InsertionSort"/>
+        <RadioButton android:id="@+id/rbInterchange"
+            android:text="InterchangeSort"/>
+    </RadioGroup>
+
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button android:id="@+id/btnSort"
+            android:text="SẮP XẾP"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+        <Button android:id="@+id/btnClose"
+            android:text="ĐÓNG"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kết quả sắp xếp:"/>
+3
+    <TextView android:id="@+id/tvResult"
+        android:text="(Hiển thị tại đây)"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
